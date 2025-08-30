@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-lang-key="page_title">Vikram Sarabhai: Pioneer of Indian Science</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+            color: #1e293b;
+        }
+        .nav-btn.active {
+            background-color: #334155;
+            color: #f8fafc;
+        }
+        .concept-card {
+            background-color: #f1f5f9;
+            border-left: 5px solid #334155;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .concept-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+        }
+        .timeline-item {
+            border-left: 3px solid #64748b;
+        }
+        .timeline-dot {
+            background-color: #334155;
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+
+    <header class="bg-white/90 backdrop-blur-md sticky top-0 z-50 shadow-sm">
+        <nav class="container mx-auto px-4 md:px-6 py-4 flex flex-col md:flex-row justify-between items-center text-center md:text-left">
+            <div>
+                <h1 class="text-xl md:text-2xl font-bold text-[#1e293b]" data-lang-key="title_header">Vikram Sarabhai: The Visionary</h1>
+            </div>
+            <div class="mt-2 md:mt-0 flex items-center space-x-2 bg-[#e2e8f0] p-1 rounded-full">
+                <button id="lang-en" class="nav-btn px-4 py-2 text-sm font-semibold rounded-full active transition-all duration-300">English</button>
+                <button id="lang-gu" class="nav-btn px-4 py-2 text-sm font-semibold rounded-full transition-all duration-300">ગુજરાતી</button>
+                <button id="lang-hi" class="nav-btn px-4 py-2 text-sm font-semibold rounded-full transition-all duration-300">हिन्दी</button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container mx-auto px-4 md:px-6 py-8 md:py-12">
+        <section id="intro" class="mb-12 md:mb-16 text-center">
+            <h2 class="text-4xl md:text-5xl font-bold mb-4" data-lang-key="hero_title">Father of the Indian Space Program</h2>
+            <p class="text-lg md:text-xl text-gray-700 max-w-4xl mx-auto mt-4" data-lang-key="hero_subtitle">A tribute to the physicist and industrialist who spearheaded India's journey into space and made significant contributions to science, education, and development.</p>
+        </section>
+        
+        <section id="key-concepts" class="mb-12">
+            <h3 class="text-3xl font-semibold text-center mb-6" data-lang-key="contributions_title">Key Contributions</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="concept-card p-6 rounded-lg shadow-md">
+                    <div class="text-4xl text-[#334155] mb-4"><i class="fas fa-rocket"></i></div>
+                    <h4 class="text-2xl font-bold mb-2" data-lang-key="isro_title">Indian Space Research Organisation (ISRO)</h4>
+                    <p class="mb-4 text-gray-700" data-lang-key="isro_desc">Dr. Sarabhai is widely regarded as the father of the Indian space program. He was instrumental in establishing **ISRO** in 1969 with the vision of using space technology for national development. He believed that space technology was vital for a developing country like India to solve its problems in communication and meteorology.</p>
+                </div>
+                <div class="concept-card p-6 rounded-lg shadow-md">
+                    <div class="text-4xl text-[#334155] mb-4"><i class="fas fa-microscope"></i></div>
+                    <h4 class="text-2xl font-bold mb-2" data-lang-key="prl_title">Physical Research Laboratory (PRL)</h4>
+                    <p class="mb-4 text-gray-700" data-lang-key="prl_desc">He founded the **Physical Research Laboratory** (PRL) in Ahmedabad in 1947. Initially focusing on cosmic rays, the laboratory later expanded its research into space science, atmospheric science, and theoretical physics. It became a breeding ground for many of India's top scientists and a cornerstone of the country's scientific research.</p>
+                </div>
+                <div class="concept-card p-6 rounded-lg shadow-md">
+                    <div class="text-4xl text-[#334155] mb-4"><i class="fas fa-book-reader"></i></div>
+                    <h4 class="text-2xl font-bold mb-2" data-lang-key="education_title">Education and Institution Building</h4>
+                    <p class="mb-4 text-gray-700" data-lang-key="education_desc">Beyond science, he was a key figure in establishing several world-class institutions. He played a crucial role in founding the Indian Institute of Management (IIM), Ahmedabad. His vision was to create centers of excellence in education to build a self-reliant India.</p>
+                </div>
+                <div class="concept-card p-6 rounded-lg shadow-md">
+                    <div class="text-4xl text-[#334155] mb-4"><i class="fas fa-atom"></i></div>
+                    <h4 class="text-2xl font-bold mb-2" data-lang-key="nuclear_title">Contributions to Nuclear Energy</h4>
+                    <p class="mb-4 text-gray-700" data-lang-key="nuclear_desc">After the death of Dr. Homi J. Bhabha, Dr. Sarabhai took over as Chairman of the Atomic Energy Commission in 1966. He continued Bhabha's work and pushed for the peaceful use of nuclear energy, helping to develop India's nuclear power capabilities.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="timeline" class="mb-12">
+            <h3 class="text-3xl font-semibold text-center mb-8" data-lang-key="timeline_title">Life and Legacy Timeline</h3>
+            <div class="relative max-w-2xl mx-auto">
+                <div class="timeline-item pl-8 pb-8">
+                    <div class="timeline-dot absolute w-4 h-4 rounded-full -left-2 mt-1"></div>
+                    <p class="font-bold text-lg" data-lang-key="timeline_1919_title">1919 - Birth</p>
+                    <p class="text-gray-700" data-lang-key="timeline_1919_desc">Born on August 12, 1919, in Ahmedabad, Gujarat.</p>
+                </div>
+                <div class="timeline-item pl-8 pb-8">
+                    <div class="timeline-dot absolute w-4 h-4 rounded-full -left-2 mt-1"></div>
+                    <p class="font-bold text-lg" data-lang-key="timeline_1947_title">1947 - Founding of PRL</p>
+                    <p class="text-gray-700" data-lang-key="timeline_1947_desc">Founded the Physical Research Laboratory (PRL) in his home in Ahmedabad.</p>
+                </div>
+                <div class="timeline-item pl-8 pb-8">
+                    <div class="timeline-dot absolute w-4 h-4 rounded-full -left-2 mt-1"></div>
+                    <p class="font-bold text-lg" data-lang-key="timeline_1962_title">1962 - Space Program Genesis</p>
+                    <p class="text-gray-700" data-lang-key="timeline_1962_desc">Formed the Indian National Committee for Space Research (INCOSPAR), the precursor to ISRO.</p>
+                </div>
+                <div class="timeline-item pl-8 pb-8">
+                    <div class="timeline-dot absolute w-4 h-4 rounded-full -left-2 mt-1"></div>
+                    <p class="font-bold text-lg" data-lang-key="timeline_1969_title">1969 - Founding of ISRO</p>
+                    <p class="text-gray-700" data-lang-key="timeline_1969_desc">The Indian Space Research Organisation (ISRO) was formally created, with Sarabhai as its first Chairman.</p>
+                </div>
+                <div class="timeline-item pl-8">
+                    <div class="timeline-dot absolute w-4 h-4 rounded-full -left-2 mt-1"></div>
+                    <p class="font-bold text-lg" data-lang-key="timeline_1971_title">1971 - Demise</p>
+                    <p class="text-gray-700" data-lang-key="timeline_1971_desc">Passed away on December 30, 1971, in Kovalam, Kerala. His vision continues to guide India's space missions.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="text-center py-8 mt-12 border-t border-gray-200 bg-white">
+        <p class="text-gray-600" data-lang-key="footer_text">An interactive tribute to the life and work of Dr. Vikram Sarabhai.</p>
+    </footer>
+
+    <script>
+        const translations = {
+            en: {
+                page_title: "Vikram Sarabhai: Pioneer of Indian Science",
+                title_header: "Vikram Sarabhai: The Visionary",
+                hero_title: "Father of the Indian Space Program",
+                hero_subtitle: "A tribute to the physicist and industrialist who spearheaded India's journey into space and made significant contributions to science, education, and development.",
+                contributions_title: "Key Contributions",
+                isro_title: "Indian Space Research Organisation (ISRO)",
+                isro_desc: "Dr. Sarabhai is widely regarded as the father of the Indian space program. He was instrumental in establishing **ISRO** in 1969 with the vision of using space technology for national development. He believed that space technology was vital for a developing country like India to solve its problems in communication and meteorology.",
+                prl_title: "Physical Research Laboratory (PRL)",
+                prl_desc: "He founded the **Physical Research Laboratory** (PRL) in Ahmedabad in 1947. Initially focusing on cosmic rays, the laboratory later expanded its research into space science, atmospheric science, and theoretical physics. It became a breeding ground for many of India's top scientists and a cornerstone of the country's scientific research.",
+                education_title: "Education and Institution Building",
+                education_desc: "Beyond science, he was a key figure in establishing several world-class institutions. He played a crucial role in founding the Indian Institute of Management (IIM), Ahmedabad. His vision was to create centers of excellence in education to build a self-reliant India.",
+                nuclear_title: "Contributions to Nuclear Energy",
+                nuclear_desc: "After the death of Dr. Homi J. Bhabha, Dr. Sarabhai took over as Chairman of the Atomic Energy Commission in 1966. He continued Bhabha's work and pushed for the peaceful use of nuclear energy, helping to develop India's nuclear power capabilities.",
+                timeline_title: "Life and Legacy Timeline",
+                timeline_1919_title: "1919 - Birth",
+                timeline_1919_desc: "Born on August 12, 1919, in Ahmedabad, Gujarat.",
+                timeline_1947_title: "1947 - Founding of PRL",
+                timeline_1947_desc: "Founded the Physical Research Laboratory (PRL) in his home in Ahmedabad.",
+                timeline_1962_title: "1962 - Space Program Genesis",
+                timeline_1962_desc: "Formed the Indian National Committee for Space Research (INCOSPAR), the precursor to ISRO.",
+                timeline_1969_title: "1969 - Founding of ISRO",
+                timeline_1969_desc: "The Indian Space Research Organisation (ISRO) was formally created, with Sarabhai as its first Chairman.",
+                timeline_1971_title: "1971 - Demise",
+                timeline_1971_desc: "Passed away on December 30, 1971, in Kovalam, Kerala. His vision continues to guide India's space missions.",
+                footer_text: "An interactive tribute to the life and work of Dr. Vikram Sarabhai."
+            },
+            gu: {
+                page_title: "વિક્રમ સારાભાઈ: ભારતીય વિજ્ઞાનના અગ્રદૂત",
+                title_header: "વિક્રમ સારાભાઈ: દ્રષ્ટિવાન",
+                hero_title: "ભારતીય અંતરિક્ષ કાર્યક્રમના પિતા",
+                hero_subtitle: "ભૌતિકશાસ્ત્રી અને ઉદ્યોગપતિને શ્રદ્ધાંજલિ, જેમણે ભારતના અવકાશ પ્રવાસનું નેતૃત્વ કર્યું અને વિજ્ઞાન, શિક્ષણ અને વિકાસમાં નોંધપાત્ર યોગદાન આપ્યું.",
+                contributions_title: "મુખ્ય યોગદાન",
+                isro_title: "ભારતીય અંતરિક્ષ અનુસંધાન સંગઠન (ISRO)",
+                isro_desc: "ડો. સારાભાઈને ભારતીય અંતરિક્ષ કાર્યક્રમના પિતા તરીકે વ્યાપકપણે ગણવામાં આવે છે. તેમણે 1969માં **ISRO** ની સ્થાપના કરવામાં મુખ્ય ભૂમિકા ભજવી હતી, જેનો ઉદ્દેશ રાષ્ટ્રીય વિકાસ માટે અવકાશ ટેકનોલોજીનો ઉપયોગ કરવાનો હતો. તેમનું માનવું હતું કે ભારત જેવા વિકાસશીલ દેશ માટે સંદેશાવ્યવહાર અને હવામાનશાસ્ત્રની સમસ્યાઓ ઉકેલવા માટે અવકાશ ટેકનોલોજી અત્યંત મહત્વપૂર્ણ છે.",
+                prl_title: "ફિઝિકલ રિસર્ચ લેબોરેટરી (PRL)",
+                prl_desc: "તેમણે 1947માં અમદાવાદમાં **ફિઝિકલ રિસર્ચ લેબોરેટરી** (PRL) ની સ્થાપના કરી. શરૂઆતમાં કોસ્મિક કિરણો પર ધ્યાન કેન્દ્રિત કરીને, પ્રયોગશાળાએ પાછળથી અવકાશ વિજ્ઞાન, વાતાવરણીય વિજ્ઞાન અને સૈદ્ધાંતિક ભૌતિકશાસ્ત્રમાં તેના સંશોધનનો વિસ્તાર કર્યો. તે ભારતના ઘણા ટોચના વૈજ્ઞાનિકો માટે એક ઉછેરભૂમિ અને દેશના વૈજ્ઞાનિક સંશોધનનો પાયો બન્યો.",
+                education_title: "શિક્ષણ અને સંસ્થાકીય નિર્માણ",
+                education_desc: "વિજ્ઞાન ઉપરાંત, તેઓ અનેક વિશ્વ-કક્ષાની સંસ્થાઓની સ્થાપનામાં મુખ્ય વ્યક્તિ હતા. તેમણે ઇન્ડિયન ઇન્સ્ટિટ્યૂટ ઓફ મેનેજમેન્ટ (IIM), અમદાવાદની સ્થાપનામાં મહત્વપૂર્ણ ભૂમિકા ભજવી હતી. તેમનો ઉદ્દેશ આત્મનિર્ભર ભારત બનાવવા માટે શિક્ષણમાં ઉત્કૃષ્ટતાના કેન્દ્રો સ્થાપવાનો હતો.",
+                nuclear_title: "પરમાણુ ઉર્જામાં યોગદાન",
+                nuclear_desc: "ડો. હોમી જે. ભાભાના અવસાન પછી, ડો. સારાભાઈએ 1966માં પરમાણુ ઉર્જા આયોગના અધ્યક્ષ તરીકે પદભાર સંભાળ્યો. તેમણે ભાભાના કાર્યને આગળ ધપાવ્યું અને પરમાણુ ઉર્જાના શાંતિપૂર્ણ ઉપયોગ માટે દબાણ કર્યું, જેનાથી ભારતીય પરમાણુ ઊર્જા ક્ષમતાઓ વિકસાવવામાં મદદ મળી.",
+                timeline_title: "જીવન અને વારસાની સમયરેખા",
+                timeline_1919_title: "1919 - જન્મ",
+                timeline_1919_desc: "12 ઓગસ્ટ, 1919ના રોજ અમદાવાદ, ગુજરાતમાં જન્મ.",
+                timeline_1947_title: "1947 - PRLની સ્થાપના",
+                timeline_1947_desc: "અમદાવાદમાં તેમના ઘરે ફિઝિકલ રિસર્ચ લેબોરેટરી (PRL)ની સ્થાપના કરી.",
+                timeline_1962_title: "1962 - અંતરિક્ષ કાર્યક્રમનો પ્રારંભ",
+                timeline_1962_desc: "ઇન્ડિયન નેશનલ કમિટી ફોર સ્પેસ રિસર્ચ (INCOSPAR), જે ISROનો પુરોગામી હતો, તેની રચના કરી.",
+                timeline_1969_title: "1969 - ISROની સ્થાપના",
+                timeline_1969_desc: "ભારતીય અંતરિક્ષ અનુસંધાન સંગઠન (ISRO) ની ઔપચારિક રીતે રચના કરવામાં આવી, અને સારાભાઈ તેના પ્રથમ અધ્યક્ષ બન્યા.",
+                timeline_1971_title: "1971 - અવસાન",
+                timeline_1971_desc: "30 ડિસેમ્બર, 1971ના રોજ કેરળના કોવલમ ખાતે અવસાન. તેમનું વિઝન ભારતના અવકાશ મિશનોનું માર્ગદર્શન કરતું રહે છે.",
+                footer_text: "ડો. વિક્રમ સારાભાઈના જીવન અને કાર્યને એક ઇન્ટરએક્ટિવ શ્રદ્ધાંજલિ."
+            },
+            hi: {
+                page_title: "विक्रम साराभाई: भारतीय विज्ञान के अग्रदूत",
+                title_header: "विक्रम साराभाई: दूरदर्शी",
+                hero_title: "भारतीय अंतरिक्ष कार्यक्रम के जनक",
+                hero_subtitle: "भौतिक विज्ञानी और उद्योगपति को एक श्रद्धांजलि, जिन्होंने भारत की अंतरिक्ष यात्रा का नेतृत्व किया और विज्ञान, शिक्षा और विकास में महत्वपूर्ण योगदान दिया।",
+                contributions_title: "मुख्य योगदान",
+                isro_title: "भारतीय अंतरिक्ष अनुसंधान संगठन (ISRO)",
+                isro_desc: "डॉ. साराभाई को भारतीय अंतरिक्ष कार्यक्रम के जनक के रूप में व्यापक रूप से माना जाता है। उन्होंने 1969 में **ISRO** की स्थापना में महत्वपूर्ण भूमिका निभाई, जिसका उद्देश्य राष्ट्रीय विकास के लिए अंतरिक्ष प्रौद्योगिकी का उपयोग करना था। उनका मानना था कि भारत जैसे विकासशील देश के लिए संचार और मौसम विज्ञान में अपनी समस्याओं को हल करने के लिए अंतरिक्ष प्रौद्योगिकी महत्वपूर्ण थी।",
+                prl_title: "भौतिक अनुसंधान प्रयोगशाला (PRL)",
+                prl_desc: "उन्होंने 1947 में अहमदाबाद में **भौतिक अनुसंधान प्रयोगशाला** (PRL) की स्थापना की। शुरू में ब्रह्मांडीय किरणों पर ध्यान केंद्रित करते हुए, प्रयोगशाला ने बाद में अंतरिक्ष विज्ञान, वायुमंडलीय विज्ञान और सैद्धांतिक भौतिकी में अपने अनुसंधान का विस्तार किया। यह भारत के कई शीर्ष वैज्ञानिकों के लिए एक प्रजनन स्थल और देश के वैज्ञानिक अनुसंधान का एक आधारशिला बन गया।",
+                education_title: "शिक्षा और संस्था निर्माण",
+                education_desc: "विज्ञान के अलावा, वे कई विश्व-स्तरीय संस्थानों की स्थापना में एक महत्वपूर्ण व्यक्ति थे। उन्होंने भारतीय प्रबंधन संस्थान (IIM), अहमदाबाद की स्थापना में एक महत्वपूर्ण भूमिका निभाई। उनका उद्देश्य आत्मनिर्भर भारत बनाने के लिए शिक्षा में उत्कृष्टता के केंद्र बनाना था।",
+                nuclear_title: "परमाणु ऊर्जा में योगदान",
+                nuclear_desc: "डॉ. होमी जे. भाभा की मृत्यु के बाद, डॉ. साराभाई ने 1966 में परमाणु ऊर्जा आयोग के अध्यक्ष के रूप में पदभार संभाला। उन्होंने भाभा के काम को जारी रखा और परमाणु ऊर्जा के शांतिपूर्ण उपयोग पर जोर दिया, जिससे भारत की परमाणु ऊर्जा क्षमताओं को विकसित करने में मदद मिली।",
+                timeline_title: "जीवन और विरासत की समयरेखा",
+                timeline_1919_title: "1919 - जन्म",
+                timeline_1919_desc: "12 अगस्त, 1919 को अहमदाबाद, गुजरात में जन्म।",
+                timeline_1947_title: "1947 - PRL की स्थापना",
+                timeline_1947_desc: "उन्होंने अहमदाबाद में अपने घर में भौतिक अनुसंधान प्रयोगशाला (PRL) की स्थापना की।",
+                timeline_1962_title: "1962 - अंतरिक्ष कार्यक्रम की उत्पत्ति",
+                timeline_1962_desc: "भारतीय राष्ट्रीय अंतरिक्ष अनुसंधान समिति (INCOSPAR), जो ISRO का पूर्ववर्ती था, का गठन किया।",
+                timeline_1969_title: "1969 - ISRO की स्थापना",
+                timeline_1969_desc: "भारतीय अंतरिक्ष अनुसंधान संगठन (ISRO) का औपचारिक रूप से गठन किया गया, जिसमें साराभाई इसके पहले अध्यक्ष बने।",
+                timeline_1971_title: "1971 - निधन",
+                timeline_1971_desc: "30 दिसंबर, 1971 को कोवलम, केरल में निधन। उनका दृष्टिकोण भारत के अंतरिक्ष मिशनों का मार्गदर्शन करता रहता है।",
+                footer_text: "डॉ. विक्रम સારાભાઈ के जीवन और कार्य को एक इंटरैक्टिव श्रद्धांजलि।"
+            }
+        };
+
+        function changeLanguage(lang) {
+            document.querySelectorAll('[data-lang-key]').forEach(el => {
+                const key = el.getAttribute('data-lang-key');
+                const translation = translations[lang][key] || translations['en'][key];
+                el.innerHTML = translation;
+            });
+            document.querySelectorAll('.nav-btn').forEach(btn => btn.classList.remove('active'));
+            document.querySelector(`#lang-${lang}`).classList.add('active');
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            document.getElementById('lang-en').addEventListener('click', () => changeLanguage('en'));
+            document.getElementById('lang-gu').addEventListener('click', () => changeLanguage('gu'));
+            document.getElementById('lang-hi').addEventListener('click', () => changeLanguage('hi'));
+            changeLanguage('en');
+        });
+    </script>
+</body>
+</html>
